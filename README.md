@@ -18,7 +18,7 @@ This section details my professional journey, highlighting key roles, companies,
 
 ### 4. Certifications
 ![Certifications](./public/screenshot_certifications.png)
-Displays official recognitions and achievements. The grid layout is optimized to make each certification stand out using solid hard shadows.
+Displays official recognitions and achievements. The grid layout is optimized to make each certification stand out using soli d hard shadows.
 
 ### 5. Projects
 ![Projects](./public/screenshot_projects.png)
