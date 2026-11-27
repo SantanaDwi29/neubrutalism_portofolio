@@ -49,7 +49,7 @@ export const Hero = () => {
           </a>
 
           <a
-            href="https://drive.google.com/file/d/1XwoxxsxWcmVBZScjTSJ7giGYm07xLilK/view?usp=drive_link"
+            href="https://drive.google.com/file/d/1JTG7aBFG9-RSHk5LpLZl__IgU27Dl_UI/view?usp=sharing"
             target="_blank"
             rel="noreferrer"
             className="anime-tag hover:translate-y-[-2px] transition-transform cursor-pointer font-bold gap-1.5 shadow-sm"
