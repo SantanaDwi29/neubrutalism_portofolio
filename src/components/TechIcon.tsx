@@ -70,6 +70,7 @@ const logoMap: Record<string, string> = {
   MongoDB: 'mongodb/mongodb-original.svg',
   Redis: 'redis/redis-original.svg',
   PostgreSQL: 'postgresql/postgresql-original.svg',
+  Supabase: 'supabase/supabase-original.svg',
   Docker: 'docker/docker-original.svg',
   Git: 'git/git-original.svg',
   Jenkins: 'jenkins/jenkins-original.svg',
@@ -201,6 +202,8 @@ const resolveTechIcon = (name: string): LucideIcon => {
   if (clean.includes('mongo')) return Leaf;
   if (clean.includes('redis')) return MemoryStick;
   if (clean.includes('docker')) return Box;
+  if (clean.includes('jenkins')) return Settings;
+  if (clean.includes('supabase')) return Database;
   if (clean.includes('git')) return GitBranch;
   if (clean.includes('n8n') || clean.includes('workflow')) return Workflow;
   if (clean.includes('vercel') || clean.includes('aws') || clean.includes('cloud')) return Cloud;

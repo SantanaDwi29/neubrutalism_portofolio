@@ -33,7 +33,7 @@ const groups = [
     icon: Database,
     heading: 'A place for every detail.',
     description: 'Data models and storage for inventory, attendance, and the records a business relies on every day.',
-    skills: ['MySQL', 'MariaDB', 'MongoDB', 'Redis', 'PostgreSQL'],
+    skills: ['MySQL', 'MariaDB', 'MongoDB', 'Redis', 'PostgreSQL','Supabase'],
     project: 'apotek-saddasa',
     example: 'Apotek Saddasa'
   },
