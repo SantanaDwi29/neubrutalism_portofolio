@@ -43,7 +43,47 @@ import {
   type LucideIcon
 } from 'lucide-react';
 
-// Exact mapping from technology names to appropriate Lucide React icons
+// Logo resmi dari Devicon. Jika sebuah nama belum punya logo di daftar ini,
+// komponen tetap memakai ikon Lucide sebagai fallback.
+const logoMap: Record<string, string> = {
+  React: 'react/react-original.svg',
+  'Next.js': 'nextjs/nextjs-original.svg',
+  TypeScript: 'typescript/typescript-original.svg',
+  JavaScript: 'javascript/javascript-original.svg',
+  Javascript: 'javascript/javascript-original.svg',
+  'Tailwind CSS': 'tailwindcss/tailwindcss-original.svg',
+  Vite: 'vitejs/vitejs-original.svg',
+  HTML: 'html5/html5-original.svg',
+  'HTML5/CSS3': 'html5/html5-original.svg',
+  CSS: 'css3/css3-original.svg',
+  Bootstrap: 'bootstrap/bootstrap-original.svg',
+  jQuery: 'jquery/jquery-original.svg',
+  Laravel: 'laravel/laravel-original.svg',
+  Codeigniter: 'codeigniter/codeigniter-plain.svg',
+  PHP: 'php/php-original.svg',
+  php: 'php/php-original.svg',
+  Go: 'go/go-original.svg',
+  Golang: 'go/go-original.svg',
+  'Node.js': 'nodejs/nodejs-original.svg',
+  MySQL: 'mysql/mysql-original.svg',
+  MariaDB: 'mariadb/mariadb-original.svg',
+  MongoDB: 'mongodb/mongodb-original.svg',
+  Redis: 'redis/redis-original.svg',
+  PostgreSQL: 'postgresql/postgresql-original.svg',
+  Docker: 'docker/docker-original.svg',
+  Git: 'git/git-original.svg',
+  Jenkins: 'jenkins/jenkins-original.svg',
+  'CI/CD': 'githubactions/githubactions-original.svg',
+  'GitHub Actions': 'githubactions/githubactions-original.svg',
+  Vercel: 'vercel/vercel-original.svg',
+  Flutter: 'flutter/flutter-original.svg',
+  Dart: 'dart/dart-original.svg',
+  AWS: 'amazonwebservices/amazonwebservices-original-wordmark.svg',
+};
+
+const deviconUrl = (path: string) => `https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/${path}`;
+
+// Exact mapping to Lucide icons used as fallback for tools without a Devicon logo.
 const iconMap: Record<string, LucideIcon> = {
   // Frontend
   'React': Atom,
@@ -182,15 +222,28 @@ interface TechIconProps {
 
 export const TechIcon: React.FC<TechIconProps> = ({ name, size = 15, showName = true, className = '' }) => {
   const IconComponent = resolveTechIcon(name);
+  const logoPath = logoMap[name] || logoMap[name.replace(/\s+\d+$/, '')];
 
   return (
     <span className={`inline-flex items-center gap-1.5 ${className}`}>
-      <IconComponent
-        size={size}
-        className="shrink-0 text-[var(--color-rose)] transition-transform duration-200 group-hover:scale-110"
-        strokeWidth={2}
-        aria-hidden="true"
-      />
+      {logoPath ? (
+        <img
+          src={deviconUrl(logoPath)}
+          width={size}
+          height={size}
+          alt=""
+          loading="lazy"
+          className="shrink-0 object-contain transition-transform duration-200 group-hover:scale-110"
+          onError={(event) => { event.currentTarget.style.display = 'none'; }}
+        />
+      ) : (
+        <IconComponent
+          size={size}
+          className="shrink-0 text-[var(--color-rose)] transition-transform duration-200 group-hover:scale-110"
+          strokeWidth={2}
+          aria-hidden="true"
+        />
+      )}
       {showName && <span className="truncate">{name}</span>}
     </span>
   );

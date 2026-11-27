@@ -16,13 +16,13 @@ export const fallbackExperiences: ExperienceEntry[] = [
   {
     id: 'chapter-02',
     chapter: 'CHAPTER 02',
-    year: '2026 - PRESENT',
+    year: '2026 - 2026',
     role: 'Web Developer',
     company: 'CV Sinar Teknologi Indonesia',
     location: 'Full-time / Bali',
     description:
       'Continuing full-stack development and maintenance of enterprise web applications and SaaS modules. Focused on system architecture, RBAC access control, performance optimization, and API integrations.',
-    tech: ['Laravel', 'React', 'TypeScript', 'MySQL', 'Tailwind CSS'],
+    tech: ['Laravel', 'React', 'TypeScript', 'MySQL', 'Tailwind CSS','jenkins', 'Docker', 'Redis', 'AWS S3', 'WhatsApp API'],
     projectLink: '/project/apotek-saddasa',
   },
   {

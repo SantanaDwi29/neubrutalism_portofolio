@@ -43,7 +43,7 @@ const groups = [
     icon: Wrench,
     heading: 'Automation & Infrastructure.',
     description: 'CI/CD automation, workflow orchestration, version control, deployment, and service integrations for enterprise reliability.',
-    skills: ['Docker', 'Jenkins', 'n8n', 'Git', 'Vercel', 'PHP Excel', 'WhatsApp API'],
+    skills: ['Docker', 'Jenkins', 'CI/CD', 'n8n', 'Git', 'Vercel', 'PHP Excel', 'WhatsApp API'],
     project: 'kitagiat',
     example: 'Kitagiat Absensi SaaS'
   },
